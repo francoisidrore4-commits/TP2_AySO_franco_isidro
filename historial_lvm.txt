@@ -1,0 +1,28 @@
+    1  ssh-keygen -t ed25519
+    2  cat $HOME/.ssh/*.pub
+    3  mkdir repogit
+    4  cd repogit
+    5  git clone git@github.com:francoisidrore4-commits/TP2_AySO_franco_isidro.git
+    6  sudo fdisk /dev/sdd
+    7  sudo skswap /dev/sdd1
+    8  sudo skswap / dev / sdd1
+    9  sudo mkswap / dev / sdd1
+   10  sudo mkswap /dev/sdd1
+   11  sudo swapon /dev/sdd1
+   12  swapon -s
+   13  cat /proc/swaps
+   14  sudo fdisk /dev/sdc
+   15  sudo pvcreate /dev/sdd2 /dev/sdd3 /dev/ssd5 /dev/sdd6 /dev/sdc1 /dev/sdc2
+   16  sudo pvcreate /dev/sdd2 /dev/sdd3 /dev/sdd5 /dev/sdd6 /dev/sdc1 /dev/sdc2
+   17  sudo vgcreate vg_datos /dev/sdc1 /dev/sdd2
+   18  sudo vgcreate vg_web /dev/sdc2
+   19  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1
+   20  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+   21  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+   22  git add .
+   23  cd ~/repogit/TP2_AySO_franco_isidro
+   24  git add .
+   25  sudo pvs > pvs.txt
+   26  sudo vgs > vgs.txt
+   27  sudo lvs > lvs.txt 
+   28  history > historial_lvm.txt
